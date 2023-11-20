@@ -7,8 +7,7 @@
 </head>
 
 <body>
- <header>
-     <h1 class="titulo principal">Barbearia Alura</h1>
+ <header class="titulo principal">Barbearia Alura</h1>
  <header>
  <img id="banner" src="banner.jpg">
  <div class="principal">
@@ -25,3 +24,7 @@
 
 <div class="benefícios">
     <h3 classs="titulo-centralizado">Benefícios</h3>
+
+    <ul>
+        <li class="itens">Atendimento ao clientes</li>
+        <li class="itens">Espaço diferenciado
