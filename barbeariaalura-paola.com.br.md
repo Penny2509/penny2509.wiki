@@ -39,9 +39,7 @@
     <input type="radio" name="contato" value="whatsapp" id="radio-whatsapp" checked>
     WhatsApp
 </label>
-
     ## <label class="checkbox">
     <input type="checkbox" checked>
     Gostaria de receber nossas novidades por email?
 </label>
-
